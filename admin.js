@@ -1,0 +1,1 @@
+function adminLogin(){const pass=document.getElementById("adminPass").value;if(pass!=="admin123"){document.getElementById("adminMsg").innerHTML='<div class="warning">Invalid demo password.</div>';return}document.getElementById("adminGate").classList.add("hidden");document.getElementById("adminDashboard").classList.remove("hidden");}

@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Help - TripQuote Market</title><link rel="stylesheet" href="styles.css"></head><body><header class="nav">
+  <a class="brand" href="index.html"><span class="logo">✈</span><span>TripQuote Market</span></a>
+  <nav class="links">
+    <a href="index.html">Home</a>
+    <a href="customer.html">Customer Login</a>
+    <a href="agent.html">Agent Login</a>
+    <a href="chatbot.html">Help</a>
+  </nav>
+</header>
+<main class="container section"><h2>Help Assistant</h2><p class="lead">Ask about customer sign-up, flight search, airport selection, offers, payment and partner registration.</p><div class="card chat"><div class="chat-head"><h2>TripQuote Assistant</h2><p>Demo assistant. Final AI chatbot requires backend connection to an AI API.</p></div><div id="chatBody" class="chat-body"><div class="bubble bot">Hello. How can I help you today?</div></div><div class="quick"><button onclick="sendChat('How do I create customer account?')">Customer account</button><button onclick="sendChat('How do I book a flight?')">Book flight</button><button onclick="sendChat('How does airport search work?')">Airport search</button><button onclick="sendChat('How does payment work?')">Payment</button><button onclick="sendChat('How can agent sign up?')">Agent sign-up</button></div><div class="chat-input"><input id="chatInput" placeholder="Type your question..." onkeydown="if(event.key==='Enter')sendChat()"><button class="btn btn-primary" onclick="sendChat()">Send</button></div></div></main><footer class="footer">TripQuote Market public demo v3. Final production needs backend, database, live OTP, AI API, KYC provider, payment gateway, admin security, and policies.</footer><script src="chat.js"></script></body></html>
